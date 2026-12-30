@@ -1,0 +1,59 @@
+d�c. 29, 2026 12:19:57 AM org.hibernate.Version logVersion
+INFO: HHH000412: Hibernate ORM core version 7.1.0.Final
+d�c. 29, 2026 12:19:57 AM org.hibernate.cfg.Environment <clinit>
+INFO: HHH000205: Loaded properties from resource hibernate.properties: {hibernate.connection.url=jdbc:sqlserver://localhost:1433;databaseName=Bibliotheque;encrypt=false, hibernate.hbm2ddl.auto=update, hibernate.connection.password=****, hibernate.connection.username=sa}
+d�c. 29, 2026 12:19:57 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using built-in connection pool (not intended for production use)
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by com.microsoft.sqlserver.jdbc.AuthenticationJNI in an unnamed module (file:/C:/Users/yayak/.m2/repository/com/microsoft/sqlserver/mssql-jdbc/12.8.1.jre11/mssql-jdbc-12.8.1.jre11.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+d�c. 29, 2026 12:19:58 AM org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator logConnectionInfo
+INFO: HHH10001005: Database info:
+	Database JDBC URL [jdbc:sqlserver://localhost:1433;databaseName=Bibliotheque;encrypt=false;integratedSecurity=true]
+	Database driver: Microsoft JDBC Driver 12.8 for SQL Server
+	Database dialect: SQLServerDialect
+	Database version: 16.0
+	Default catalog/schema: Bibliotheque/dbo
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: 128
+	Pool: DriverManagerConnectionProviderImpl
+	Minimum pool size: 1
+	Maximum pool size: 20
+d�c. 29, 2026 12:19:59 AM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+SessionFactory created successfully!
+[OK]    Pr�t cr��
+[OK]    Date limite = +14 jours
+[OK]    Livre indisponible
+[OK]    Livre d�j� emprunt� (Ce livre est d�j� emprunt�)
+[OK]    Livre inexistant (Livre introuvable : -1)
+[OK]    Adh�rent inexistant (Adh�rent introuvable : -1)
+[OK]    4e pr�t refus� (Limite de 3 pr�ts atteinte)
+[OK]    Date de retour enregistr�e
+[OK]    Pas de p�nalit�
+[OK]    Livre de nouveau disponible
+[OK]    Double retour (Ce livre a d�j� �t� rendu)
+[OK]    Pr�t inexistant (Pr�t introuvable : -1)
+[OK]    Pr�t refus� si retard (L'adh�rent a un livre en retard)
+[OK]    P�nalit� = 5 jours x 2 DH
+[OK]    Cat�gorie en double (Cette cat�gorie existe d�j�)
+[OK]    Cat�gorie sans nom (Le nom est obligatoire)
+[OK]    Cat�gorie avec livres non supprim�e (La cat�gorie contient des livres, suppression impossible)
+[OK]    Cat�gorie vide supprim�e
+[OK]    Livre ajout�
+[OK]    Recherche par titre
+[OK]    ISBN en double (Cet ISBN existe d�j�)
+[OK]    Titre vide (Titre, auteur et ISBN sont obligatoires)
+[OK]    Livre avec pr�ts non supprim� (Ce livre a des pr�ts, suppression impossible)
+[OK]    Livre sans pr�t supprim�
+[OK]    Connexion r�ussie
+[OK]    Mauvais mot de passe (Email ou mot de passe incorrect)
+[OK]    Email en double (Cet email est d�j� utilis�)
+[OK]    Email invalide (Email invalide)
+[OK]    Membre avec pr�ts non supprim� (Ce membre a des pr�ts, suppression impossible)
+[OK]    Membre sans pr�t supprim�
+
+R�sultat : 30 OK, 0 �CHEC
